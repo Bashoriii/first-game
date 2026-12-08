@@ -1,0 +1,23 @@
+# Godot editor data — never commit
+.godot/
+/android/
+
+# Export artifacts
+*.apk
+*.aab
+*.ipa
+*.exe
+*.x86_64
+*.x86_32
+*.arm32
+*.arm64
+*.pck
+*.zip
+export/
+
+# IDE and OS files
+.vscode/settings.json
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
